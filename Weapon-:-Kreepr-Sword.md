@@ -1,6 +1,6 @@
 ![Kreepr Sword Image](https://i.imgur.com/HoCjYfB.png)
 
-The Kreepr Sword is a sword made from Kreepr Fragment and Stick
+The Kreepr Sword is a sword made with [Kreepr Fragment](https://github.com/Underiel78/KreepMod/wiki/Item-:-Kreepr-fragment) and Stick
 
 ![Craft Kreepr Sword](https://i.imgur.com/hY7KtPi.png)
 
