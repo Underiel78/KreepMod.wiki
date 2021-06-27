@@ -1,4 +1,4 @@
-![Kreepr Image](https://imgur.com/a/Yss6jfw)
+![Kreepr Image](https://i.imgur.com/dWPtUeM.png)
 
 The Kreepr is a mob that resists fire and drowning, 
 
